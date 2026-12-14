@@ -5,7 +5,7 @@
             <nav aria-label="breadcrumb">
                 <ol class="breadcrumb justify-content-center text-small">
                     <li class="breadcrumb-item"><a href="<?= base_url() ?>">Home</a></li>
-                    <li class="breadcrumb-item active" aria-current="page">regsiter</li>
+                    <li class="breadcrumb-item active" aria-current="page">Register</li>
                 </ol>
             </nav>
         </div>

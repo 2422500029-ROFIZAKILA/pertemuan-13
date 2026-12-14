@@ -17,7 +17,6 @@
     padding: 0;
 }
 </style>
-
 <div class="container mb-3 mt-4">
     <h2 class="mb-4">Keranjang Belanja</h2>
     <?php if ($this->session->flashdata('message')): ?>
@@ -84,16 +83,14 @@
                     </td>
                 </tr>
                 <?php endforeach; ?>
-
-
-
+                
                 <!-- Total Keseluruhan -->
                 <tr class="table-light ">
                     <td colspan="3" class="text-end "><strong>Total Keseluruhan:</strong></td>
                     <td><strong>Rp <?= number_format($total) ?></strong></td>
                     <td>
                         <form action="<?= base_url('pesanan/tambah') ?>" method="post" onsubmit="return confirm('Yakin ingin checkout?');">
-                                <input type="hidden" name="keranjang_id" value="<?= $keranjang_id ?>">
+                            <input type="hidden" name="keranjang_id" value="<?= $keranjang_id ?>">
                             <button type="submit" class="btn btn-success btn-sm">Checkout</button>
                         </form>
                     </td>

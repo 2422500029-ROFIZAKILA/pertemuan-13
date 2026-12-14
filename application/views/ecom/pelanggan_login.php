@@ -5,12 +5,11 @@
             <nav aria-label="breadcrumb">
                 <ol class="breadcrumb justify-content-center text-small">
                     <li class="breadcrumb-item"><a href="<?= base_url() ?>">Home</a></li>
-                    <li class="breadcrumb-item active" aria-current="page">login</li>
+                    <li class="breadcrumb-item active" aria-current="page">Login</li>
                 </ol>
             </nav>
         </div>
     </div>
-
 
     <div class="row justify-content-center mb-5">
         <div class="col-lg-5">

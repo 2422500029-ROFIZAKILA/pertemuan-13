@@ -69,6 +69,12 @@
                         <i class="right fas fa-angle-left"></i>
                       </p>
                     </a>
+                <li class="nav-item">
+                        <a href="<?= base_url('admin/pesanan') ?>" class="nav-link <?= ($this->uri->segment(2) == 'pesanan') ? 'active' : '' ?>">
+                            <i class="far fa-circle nav-icon"></i>
+                            <p>pesanan</p>
+                        </a>
+                    </li>
                 </li>    
                 <li class="nav-item">
                     <a href="<?= base_url('admin/logout') ?>" class="nav-link">
